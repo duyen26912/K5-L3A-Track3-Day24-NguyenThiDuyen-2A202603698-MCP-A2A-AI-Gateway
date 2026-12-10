@@ -4,7 +4,7 @@ Fork: https://github.com/duyen26912/K5-L3A-Track3-Day24-NguyenThiDuyen-2A2026036
 
 ## 0. Dự đoán (viết và commit TRƯỚC khi chạy thí nghiệm)
 
-Commit dự đoán: <điền mã commit>
+Commit dự đoán: 0b59b46
 
 Cơ sở để dự đoán, lấy từ lần chạy `dev` cuối cùng (server không lỗi, `workflow_sha` 6c02a315ddbb):
 `requests` = 416, `server_calls` = 416, `retries` = 0, `fallback_cases` = 0. Theo `RetryPolicy`
